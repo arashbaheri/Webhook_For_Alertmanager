@@ -1,5 +1,5 @@
 # Webhook-for-alertmanager
-Simple flask application to recive notifications from prometheus alert manager on telegram and sms(via Kavenegar)
+Simple flask application to recive notifications from prometheus alert manager on telegram and sms(via Kavenegar or Faraz SMS)
 
 # Create your python virtual environment usuig :
 ```
@@ -11,6 +11,7 @@ source .venv/bin/activate
 pip install -r requrements.txt
 ```    
 * Edit webhook.py and set your telegram_bot_token, telegram_chat_id, kavenegar_api_key, kavenegar_sender and kavenegar_receptor
+* To send SMS with Faraz SMS, set `sms_provider` to `farazsms` and set your farazsms_api_key, farazsms_line_number and farazsms_receptor. Faraz SMS uses the official REST API at https://api.farazsms.com with the `Api-Key` header. See https://docs.farazsms.com
 
 # Move webhook.service to /lib/systemd/system/ via :
 ```
